@@ -35,6 +35,8 @@ A harness is the tool shell that allows an AI agent to affect the real world. If
 | v260411 | **English** | [Harness-Engineering-The-Complete-Guide-v260411.pdf](Harness-Engineering-The-Complete-Guide-v260411.pdf) |
 | v260411 | Chinese (中文) | [Harness-Engineering-v260411-zh.pdf](Harness-Engineering-v260411-zh.pdf) |
 
+> 💡 Download the PDF for the best reading experience. GitHub's online preview may not render properly.
+
 ## About the Author
 
 **Huashu** — AI Native Coder, indie developer, AI content creator.

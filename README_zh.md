@@ -35,6 +35,8 @@ Harness是让AI agent与真实世界交互的工具壳层。如果推理模型�
 | v260411 | English | [Harness-Engineering-The-Complete-Guide-v260411.pdf](Harness-Engineering-The-Complete-Guide-v260411.pdf) |
 | v260411 | **中文** | [Harness-Engineering-v260411-zh.pdf](Harness-Engineering-v260411-zh.pdf) |
 
+> 💡 PDF 文件建议下载后阅读，体验更佳。GitHub 在线预览可能无法完整渲染。
+
 ## 关于作者
 
 **花叔** —— AI Native Coder，独立开发者，AI自媒体博主。
