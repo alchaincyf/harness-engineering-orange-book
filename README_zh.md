@@ -67,6 +67,13 @@ Harness是让AI agent与真实世界交互的工具壳层。如果推理模型�
 6. **Polymarket 指南** —— 预测市场
 7. **Gemma 4** ——（写作中）
 
+## 📚 在线阅读（WorkBuddy）
+
+本书已同步到 WorkBuddy 资料库：每章一个网页，也可以直接把链接丢给你的 Agent 当上下文。
+
+https://www.workbuddy.cn/space/d/XaAUeol6AD4l
+
+全部橙皮书入口：https://www.workbuddy.cn/space/d/YcllWXknAUoMk6lFSWdfbI
 ## 许可
 
 本作品仅供学习交流使用。引用请注明出处。

@@ -66,6 +66,13 @@ This is the third book in the **AI Coding Orange Book** series:
 6. **Polymarket Guide** — Prediction markets
 7. **Gemma 4** — (In progress)
 
+## 📚 Read Online on WorkBuddy
+
+This book is also available on WorkBuddy's knowledge base, one page per chapter — or just drop the link into your agent as context.
+
+https://www.workbuddy.cn/space/d/XaAUeol6AD4l
+
+All orange books: https://www.workbuddy.cn/space/d/YcllWXknAUoMk6lFSWdfbI
 ## License
 
 This work is shared for educational purposes. Please credit the author when referencing.
