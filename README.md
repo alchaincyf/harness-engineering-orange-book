@@ -70,7 +70,7 @@ This is the third book in the **AI Coding Orange Book** series:
 
 This book is also available on WorkBuddy's knowledge base, one page per chapter — or just drop the link into your agent as context.
 
-https://www.workbuddy.cn/space/d/XaAUeol6AD4l
+https://www.workbuddy.cn/space/d/XaAUeol6AD4lNQqk1NY00W
 
 All orange books: https://www.workbuddy.cn/space/d/YcllWXknAUoMk6lFSWdfbI
 ## License
