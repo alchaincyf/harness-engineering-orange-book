@@ -2,6 +2,8 @@
 
 > Engineering Practices for the Age of AI Coding — From CLAUDE.md to a Complete Engineering System
 
+> 📖 **Read Online (Official Web Edition, Chinese — TOC navigation, chapter search & mobile layout):** [Read free on huasheng.ai →](https://www.huasheng.ai/orange-books/harness/?utm_source=github&utm_medium=readme&utm_campaign=harness-engineering-orange-book)
+
 ![Cover](screenshots/cover-en.png)
 
 ## What Is This Book?

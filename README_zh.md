@@ -2,6 +2,8 @@
 
 > AI编程时代的工程方法论——从CLAUDE.md到完整工程系统
 
+> 📖 **在线网页版阅读（支持目录跳转、章节检索与移动端排版）**：[在 huasheng.ai 免费阅读全书 →](https://www.huasheng.ai/orange-books/harness/?utm_source=github&utm_medium=readme&utm_campaign=harness-engineering-orange-book)
+
 ![封面](screenshots/cover-en.png)
 
 ## 这本书讲什么
