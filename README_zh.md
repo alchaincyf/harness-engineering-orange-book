@@ -83,3 +83,5 @@ https://www.workbuddy.cn/space/d/XaAUeol6AD4lNQqk1NY00W
 ---
 
 *「不要指望AI自己变聪明，你得给它造缰绳。」*
+
+**花叔的其他作品**：[Bird Album 鸟类图鉴](https://birdalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-harness-engineering-orange-book)，世界上每一种鸟一张插画 · [Sea Album 海洋生物图鉴](https://seaalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-harness-engineering-orange-book)，按颜色和类别认海洋生物 · [全部作品](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-harness-engineering-orange-book)

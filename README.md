@@ -82,3 +82,5 @@ This work is shared for educational purposes. Please credit the author when refe
 ---
 
 *"Don't expect AI to become smart on its own — you need to build it a harness."*
+
+**More from Huashu:** [Bird Album](https://birdalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=footer-harness-engineering-orange-book), an illustration of every bird species · [Sea Album](https://seaalbum.com/en/?utm_source=github&utm_medium=readme&utm_campaign=footer-harness-engineering-orange-book), sea creatures by color and type · [All projects](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-harness-engineering-orange-book)
